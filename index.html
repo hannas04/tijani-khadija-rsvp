@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tijani &amp; Khadija · Wedding Invitation</title>
-<meta name="description" content="You are warmly invited to the wedding of Tijani &amp; Khadija.">
+<title>Aisha &amp; Abu · Wedding Invitation</title>
+<meta name="description" content="You are warmly invited to the wedding of Aisha &amp; Abu.">
 <meta name="theme-color" content="#1c3171">
 <script>document.documentElement.className+=' js'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -111,7 +111,6 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 /* ---------- hero cover ---------- */
 .hero{position:relative;min-height:calc(100vh - var(--hdr) - var(--nav));min-height:calc(100svh - var(--hdr) - var(--nav));background:var(--cover) var(--grain);overflow:hidden;
   display:grid;place-items:center;padding:34px 0}
-.plate{position:absolute;inset:0;background:var(--art-cover) center/cover no-repeat}
 .frame{position:relative;width:min(74vw,350px);padding:46px 22px 34px;text-align:center;background:linear-gradient(180deg,#fbf8f6,#f7f2ef);
   border:1px solid rgba(92,106,150,.55);box-shadow:0 0 0 5px #f9f5f2,0 0 0 6px rgba(92,106,150,.4),0 18px 34px -10px rgba(10,24,80,.45),0 4px 10px rgba(10,24,80,.2)}
 .frame::before{content:"";position:absolute;inset:7px;border:1px solid rgba(92,106,150,.3);pointer-events:none}
@@ -157,8 +156,80 @@ section{position:relative;padding:72px 0;scroll-margin-top:var(--hdr);overflow:h
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .miss{background:var(--ice) var(--grain)}
 .miss img{display:none}
-.miss .fb{display:block}
-.fb{display:none;position:absolute;inset:-6%;background:var(--art-sprigA) center/cover no-repeat}
+
+/* ---------- embrace scene ---------- */
+.embrace{padding:72px 0 60px}
+.scene{position:relative;width:min(88vw,440px);aspect-ratio:600/640;margin:34px auto 0;overflow:hidden;border-radius:220px 220px 6px 6px;isolation:isolate;
+  box-shadow:0 0 0 6px var(--paper),0 0 0 7px rgba(28,49,113,.3),0 30px 56px -26px rgba(28,49,113,.55);background:#dfe7f6}
+.scene .sky{position:absolute;inset:0;background:
+  radial-gradient(55% 38% at 50% 28%,rgba(255,255,255,.95),rgba(255,255,255,0) 72%),
+  radial-gradient(28% 18% at 16% 60%,rgba(140,168,222,.5),transparent 72%),
+  radial-gradient(32% 20% at 86% 56%,rgba(112,144,206,.42),transparent 72%),
+  radial-gradient(20% 12% at 70% 70%,rgba(255,255,255,.55),transparent 70%),
+  linear-gradient(180deg,#bccdee 0%,#dbe5f6 38%,#f3eeeb 66%,#dfe6f4 100%)}
+.scene .sky::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.7;mix-blend-mode:multiply}
+.scene .floor{position:absolute;left:0;right:0;bottom:0;height:17%;background:linear-gradient(180deg,rgba(205,218,240,0),#c9d6ee 55%,#b4c5e6)}
+.scene .glow{position:absolute;left:14%;top:8%;width:72%;aspect-ratio:1;border-radius:50%;opacity:0;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,255,255,.55) 38%,rgba(255,255,255,0) 68%)}
+.lay{position:absolute;inset:0}
+.w{position:absolute;inset:0;will-change:transform;transform-origin:45% 94%}
+.w .part,.rot .part{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+.flip{position:absolute;inset:0;transform:scaleX(-1)}
+.rot{position:absolute;inset:0;will-change:transform}
+.foliage{position:absolute;bottom:-17%;width:40%;aspect-ratio:1;z-index:6;pointer-events:none;background:var(--art-sprigA) center/contain no-repeat}
+.foliage.l{left:-12%}
+.foliage.r{right:-12%;transform:scaleX(-1);background-image:var(--art-sprigB)}
+.pts{position:absolute;inset:0;pointer-events:none;z-index:7}
+.pt{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:calc(var(--s)*1.45);border-radius:70% 0 70% 0;opacity:0;
+  background:linear-gradient(135deg,#fff,#9db6e3);box-shadow:0 1px 3px rgba(20,40,110,.28)}
+.pt.sp{border-radius:50%;height:var(--s);background:#fff;box-shadow:0 0 8px 3px rgba(255,255,255,.95)}
+.done .pt{animation:ptf var(--d) ease-in-out var(--dl) infinite}
+.done .pt.sp{animation:twk var(--d) ease-in-out var(--dl) infinite}
+@keyframes ptf{0%{opacity:0;transform:translate3d(0,24px,0) rotate(0)}18%{opacity:.95}100%{opacity:0;transform:translate3d(var(--dx),-170px,0) rotate(var(--r))}}
+@keyframes twk{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+.cap{font:italic 400 24px/1.3 var(--text);color:var(--blue);margin-top:26px}
+.cap b{font:400 1.25em var(--script);color:var(--navy)}
+.replay{display:inline-flex;width:auto;min-width:190px;margin-top:16px}
+
+/* ---------- neutral photo placeholders ---------- */
+.gfb{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#6f84b8;
+  font:500 10px var(--ui);letter-spacing:.22em;text-transform:uppercase;background:linear-gradient(150deg,#eef2fa,#d3def2)}
+.gfb::before{content:"";position:absolute;inset:8px;border:1px solid rgba(28,49,113,.18)}
+.gfb svg{width:26px;height:26px}
+.fb{display:none;position:absolute;inset:0;align-items:center;justify-content:center;background:linear-gradient(165deg,#eef2fa,#cbd8f0);font:400 58px var(--script);color:rgba(28,49,113,.5)}
+.miss .fb{display:flex}
+
+/* ---------- motion polish (transform + opacity only) ---------- */
+.plate{position:absolute;inset:-7% 0;background:var(--art-cover) center/cover no-repeat;will-change:transform}
+.js .plate{scale:1.14}
+.intro-done .plate{animation:plateIn 3.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes plateIn{from{scale:1.14}to{scale:1}}
+.frame{z-index:2}
+.js .frame{opacity:0;transform:translate3d(0,26px,0) scale(.97)}
+.intro-done .frame{animation:frameIn 1.5s cubic-bezier(.2,.7,.2,1) .2s both}
+@keyframes frameIn{to{opacity:1;transform:none}}
+.hp{position:absolute;top:-4%;left:var(--x);width:var(--s);height:calc(var(--s)*1.45);border-radius:70% 0 70% 0;z-index:1;opacity:0;pointer-events:none;
+  background:linear-gradient(135deg,#fff,#a9c0e8);box-shadow:0 1px 3px rgba(20,40,110,.3)}
+.intro-done .hp{animation:hpf var(--d) linear var(--dl) infinite}
+@keyframes hpf{0%{opacity:0;transform:translate3d(0,0,0) rotate(0)}8%{opacity:.9}92%{opacity:.9}100%{opacity:0;transform:translate3d(var(--dx),115vh,0) rotate(var(--r))}}
+.tk{animation:tk .55s ease both}
+@keyframes tk{from{opacity:.2;transform:translate3d(0,-8px,0)}to{opacity:1;transform:none}}
+.js .tl-wrap::before{transform:scaleY(0);transform-origin:top;transition:transform 2.4s cubic-bezier(.3,.6,.2,1)}
+.js .tl-wrap.in::before{transform:none}
+.js .ev::before{transform:scale(.3);opacity:0;transition:transform .8s cubic-bezier(.3,1.5,.5,1) .25s,opacity .6s ease .25s}
+.js .ev.in::before{transform:none;opacity:1}
+.js .arch img{transform:scale(1.18);transition:transform 1.9s cubic-bezier(.2,.7,.2,1)}
+.js .arch.in img{transform:none}
+.js .gi img{transform:scale(1.2);transition:transform 1.7s cubic-bezier(.2,.7,.2,1)}
+.js .gal.in .gi img{transform:none}
+.js .gal.in .gcol:nth-child(2) .gi img{transition-delay:.2s}
+.title::after{content:"";display:block;width:54px;height:1px;background:var(--navy);opacity:.5;margin:16px auto 0}
+.js .title::after{transform:scaleX(0);transition:transform 1.3s cubic-bezier(.2,.7,.2,1) .35s}
+.js .title.in::after{transform:none}
+.btn{overflow:hidden}
+.btn:not(.ghost):not(:disabled)::after{content:"";position:absolute;inset:0;pointer-events:none;transform:translateX(-130%);animation:sheen 5.5s ease-in-out 1.5s infinite;
+  background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.26) 50%,transparent 70%)}
+@keyframes sheen{0%,62%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
 
 /* gallery */
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
@@ -245,7 +316,6 @@ footer .ht{display:inline-block;margin:22px 0 4px;font:400 30px var(--script);co
 footer .pl{margin-top:22px;font:500 10.5px var(--ui);letter-spacing:.24em;text-transform:uppercase;opacity:.7}
 footer .ffl{position:absolute;width:320px;aspect-ratio:1;opacity:.2;pointer-events:none;background:var(--art-sprigA) center/contain no-repeat;filter:saturate(.8) brightness(1.1)}
 footer .ffl.b{background-image:var(--art-sprigB)}
-.gfb{position:absolute;inset:-8%;background:var(--art-sprigB) center/cover no-repeat}
 
 @media (min-width:760px){
   body{font-size:20px}
@@ -268,7 +338,7 @@ footer .ffl.b{background-image:var(--art-sprigB)}
       <div class="shadow"></div>
       <div class="inside"><div class="card">
         <div class="cardart" aria-hidden="true"></div>
-        <div class="mini"><small>With all our love</small><b data-n="a">Tijani</b><i>&amp;</i><b data-n="b">Khadija</b></div>
+        <div class="mini"><small>With all our love</small><b data-n="a">Aisha</b><i>&amp;</i><b data-n="b">Abu</b></div>
       </div></div>
 
       <div class="door dl">
@@ -300,7 +370,7 @@ footer .ffl.b{background-image:var(--art-sprigB)}
         <div class="face back"></div>
       </div>
 
-      <div class="emboss" id="embossNames">Tijani &amp; Khadija</div>
+      <div class="emboss" id="embossNames">Aisha &amp; Abu</div>
       <div class="band"></div>
       <div class="bow" aria-hidden="true"></div>
       <div class="tapt"><span>Tap to open</span></div>
@@ -337,7 +407,7 @@ footer .ffl.b{background-image:var(--art-sprigB)}
 
 <!-- ============ HEADER ============ -->
 <header class="hdr">
-  <a class="mono" href="#home" id="monoLink" aria-label="Back to top">T&amp;K</a>
+  <a class="mono" href="#home" id="monoLink" aria-label="Back to top">A&amp;A</a>
   <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i></button>
 </header>
 <nav class="menu" id="menu" aria-label="Menu" aria-hidden="true">
@@ -348,10 +418,11 @@ footer .ffl.b{background-image:var(--art-sprigB)}
 <!-- ============ HERO ============ -->
 <section class="hero" id="home" style="padding:34px 0;scroll-margin-top:0">
   <div class="plate" aria-hidden="true"></div>
+  <i class="hp" style="--x:8%;--s:9px;--dx:40px;--r:300deg;--d:16s;--dl:0s"></i><i class="hp" style="--x:22%;--s:12px;--dx:-30px;--r:-260deg;--d:19s;--dl:4s"></i><i class="hp" style="--x:36%;--s:8px;--dx:50px;--r:340deg;--d:15s;--dl:9s"></i><i class="hp" style="--x:52%;--s:11px;--dx:-40px;--r:-300deg;--d:21s;--dl:2s"></i><i class="hp" style="--x:66%;--s:9px;--dx:30px;--r:280deg;--d:17s;--dl:7s"></i><i class="hp" style="--x:80%;--s:12px;--dx:-50px;--r:-320deg;--d:20s;--dl:11s"></i><i class="hp" style="--x:92%;--s:8px;--dx:-30px;--r:260deg;--d:16s;--dl:5s"></i>
   <div class="frame">
     <i class="o a"></i><i class="o b"></i><i class="o c"></i><i class="o d"></i>
     <p class="eyebrow rv" id="hTag" style="--d:.1s">With all our love we invite you</p>
-    <h1 class="names rv" style="--d:.3s"><span data-n="a">Tijani</span><span class="amp">&amp;</span><span data-n="b">Khadija</span></h1>
+    <h1 class="names rv" style="--d:.3s"><span data-n="a">Aisha</span><span class="amp">&amp;</span><span data-n="b">Abu</span></h1>
     <div class="rule rv" style="--d:.5s"></div>
     <p class="datex rv" id="hDate" style="--d:.6s">05 · 12 · 2027</p>
     <p class="where rv" id="hWhere" style="--d:.75s">Lagos · Nigeria</p>
@@ -388,16 +459,48 @@ footer .ffl.b{background-image:var(--art-sprigB)}
     <h2 class="title rv">Our <em>Story</em></h2>
     <div id="storyText"></div>
     <div class="arch rv" id="coupleArch">
-      <img id="coupleImg" alt="Tijani and Khadija" loading="lazy" decoding="async" width="600" height="800">
+      <img id="coupleImg" alt="Aisha and Abu" loading="lazy" decoding="async" width="600" height="800">
       <div class="fb" aria-hidden="true"></div>
     </div>
+  </div>
+</section>
+
+<!-- ============ EMBRACE ============ -->
+<section class="embrace" id="embrace">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+    <linearGradient id="eSkin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcfdff"/><stop offset="1" stop-color="#cbd8f1"/></linearGradient>
+    <linearGradient id="eGown" x1="0" y1="0" x2="1" y2=".25"><stop offset="0" stop-color="#dfe8f8"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#c3d2ee"/></linearGradient>
+    <linearGradient id="eKaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a1d5e"/><stop offset=".5" stop-color="#244aa6"/><stop offset="1" stop-color="#112c78"/></linearGradient>
+    <linearGradient id="eGele" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7f9bd2"/><stop offset=".55" stop-color="#cfdcf4"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <linearGradient id="eVeil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#c4d3f0" stop-opacity=".25"/></linearGradient>
+    <linearGradient id="eCap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c3f9a"/><stop offset="1" stop-color="#081a55"/></linearGradient>
+    <filter id="eBlur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs></svg>
+  <div class="wrap">
+    <span class="kick rv">02</span>
+    <h2 class="title rv">Together <em>at last</em></h2>
+    <p class="lead rv" style="font-size:22px">Every road led us to this embrace</p>
+  </div>
+  <div class="scene rv" id="scene" role="img" aria-label="Illustration of Aisha and Abu walking toward each other and embracing">
+    <div class="sky"></div>
+    <div class="glow" id="glow"></div>
+    <div class="floor"></div>
+    <div class="lay" id="L1"></div>
+    <div class="lay" id="L2"></div>
+    <div class="lay" id="L3"></div>
+    <div class="foliage l"></div><div class="foliage r"></div>
+    <div class="pts" id="pts"></div>
+  </div>
+  <div class="wrap" style="text-align:center">
+    <p class="cap rv" id="embCap"></p>
+    <button class="btn ghost replay rv" id="replay" type="button">Watch again</button>
   </div>
 </section>
 
 <!-- ============ GALLERY ============ -->
 <section id="gallery" style="padding-top:20px">
   <div class="wrap">
-    <span class="kick rv">02</span>
+    <span class="kick rv">03</span>
     <h2 class="title rv">The <em>Gallery</em></h2>
     <p class="lead rv" style="font-size:22px">Moments we treasure</p>
     <div class="gal rv" id="gal"></div>
@@ -407,7 +510,7 @@ footer .ffl.b{background-image:var(--art-sprigB)}
 <!-- ============ ORDER OF THE DAY ============ -->
 <section id="day">
   <div class="wrap">
-    <span class="kick rv">03</span>
+    <span class="kick rv">04</span>
     <h2 class="title rv">The <em>Day</em></h2>
     <p class="lead rv" style="font-size:22px">Order of the day</p>
     <div class="tl-wrap" id="events"></div>
@@ -418,7 +521,7 @@ footer .ffl.b{background-image:var(--art-sprigB)}
 <section class="rsvp" id="rsvp">
   <div class="corner l" aria-hidden="true"></div>
   <div class="wrap">
-    <span class="kick rv">04</span>
+    <span class="kick rv">05</span>
     <h2 class="title rv">R<em>.</em>S<em>.</em>V<em>.</em>P</h2>
     <p class="deadline rv" id="deadline"></p>
     <div class="box rv">
@@ -471,7 +574,7 @@ footer .ffl.b{background-image:var(--art-sprigB)}
 <!-- ============ RULES ============ -->
 <section class="rules" id="rules" style="padding-top:20px">
   <div class="wrap">
-    <span class="kick rv">05</span>
+    <span class="kick rv">06</span>
     <h2 class="title rv">Dress code <em>&amp;</em> Rules</h2>
     <ul class="rv" id="rulesList"></ul>
   </div>
@@ -481,9 +584,9 @@ footer .ffl.b{background-image:var(--art-sprigB)}
 <footer>
   <div class="ffl" style="top:-70px;left:-90px" aria-hidden="true"></div>
   <div class="ffl b" style="bottom:-70px;right:-90px;transform:rotate(180deg)" aria-hidden="true"></div>
-  <div class="m" id="fMono">T&amp;K</div>
+  <div class="m" id="fMono">A&amp;A</div>
   <small>With love</small>
-  <div class="fn"><span data-n="a">Tijani</span> &amp; <span data-n="b">Khadija</span></div>
+  <div class="fn"><span data-n="a">Aisha</span> &amp; <span data-n="b">Abu</span></div>
   <div class="fd" id="fDate"></div>
   <div class="ht" id="hashtag"></div>
   <div class="pl" id="planner"></div>
@@ -506,8 +609,8 @@ footer .ffl.b{background-image:var(--art-sprigB)}
 
 <script>
 const SB_URL="https://wwxqphxhdrhcusvjffka.supabase.co";
-const SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind3eHFwaHhoZHJoY3VzdmpmZmthIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM2MDMxMTYsImV4cCI6MjEwOTE3OTExNn0.Ltw3iL2EeX3E-utG66gRE2r-MtBeNQ1IJEhpy4mY730";
-const EVENT_SLUG="tijani-khadija";
+const SB_KEY="PASTE-ANON-KEY-HERE";
+const EVENT_SLUG="aisha-abu";
 const sb=window.supabase.createClient(SB_URL,SB_KEY);
 
 /* =====================================================================
@@ -515,9 +618,9 @@ const sb=window.supabase.createClient(SB_URL,SB_KEY);
    ===================================================================== */
 const CONFIG={
   // Names (used everywhere on the page)
-  coupleA:"Tijani",
-  coupleB:"Khadija",
-  monogram:"T&K",                         // shown in the header circle and footer
+  coupleA:"Aisha",
+  coupleB:"Abu",
+  monogram:"A&A",                         // shown in the header circle and footer
 
   // Date & time. Keep the +01:00 offset: it is Africa/Lagos (WAT). The weekday is worked out automatically.
   dateISO:"2027-12-05T11:00:00+01:00",
@@ -530,7 +633,7 @@ const CONFIG={
 
   // Credits
   plannerCredit:"Planned by Ever After Events",
-  hashtag:"#TijaniWedsKhadija",
+  hashtag:"#AishaWedsAbu",
 
   // Aso Ebi button (rule 8). Set enabled:true only if this wedding has an Aso Ebi shop.
   asoEbi:{enabled:false,url:"asoebi.html"},
@@ -546,11 +649,8 @@ const CONFIG={
 
   // Photos — put these files in the same folder as index.html
   photos:{
-    couple:"Elegant Blue and White Wedding Portrait.png",
-    gallery:[
-      "Elegant Blue and White Wedding Portrait.png",
-      "Elegant Blue-and-White Wedding Embrace.png"
-    ]
+    couple:"couples-img.jpeg",
+    gallery:["gallery-1.jpeg","gallery-2.jpeg","gallery-3.jpeg","gallery-4.jpeg"]
   },
 
   // Order of the day. "directions" is what Google Maps will search for.
@@ -616,9 +716,10 @@ cImg.src=CONFIG.photos.couple;
 
 // gallery
 const G=CONFIG.photos.gallery,asp=['4/5','1/1','1/1','4/5'],cols=[[],[]];
-G.forEach((src,i)=>cols[i%2].push(`<button class="gi" style="aspect-ratio:${asp[i%4]}" data-i="${i}" aria-label="Open photo ${i+1}"><img src="${esc(src)}" alt="Tijani and Khadija, photo ${i+1}" loading="lazy" decoding="async"></button>`));
+G.forEach((src,i)=>cols[i%2].push(`<button class="gi" style="aspect-ratio:${asp[i%4]}" data-i="${i}" aria-label="Open photo ${i+1}"><img src="${esc(src)}" alt="Aisha and Abu, photo ${i+1}" loading="lazy" decoding="async"></button>`));
 $('#gal').innerHTML=cols.map(c=>`<div class="gcol">${c.join('')}</div>`).join('');
-document.querySelectorAll('.gi img').forEach(im=>im.addEventListener('error',()=>{const b=im.parentNode;im.remove();b.disabled=true;b.insertAdjacentHTML('beforeend','<div class="gfb" aria-hidden="true"></div>')}));
+document.querySelectorAll('.gi img').forEach(im=>im.addEventListener('error',()=>{const b=im.parentNode,n=+b.dataset.i+1;im.remove();b.disabled=true;b.insertAdjacentHTML('beforeend','<div class="gfb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.6"/><path d="M8.5 6l1.4-2h4.2l1.4 2"/></svg><span>Photo '+n+'</span></div>')}));
+document.querySelectorAll('.fb').forEach(e=>e.textContent=CONFIG.monogram);
 const lb=$('#lb'),lbI=$('#lbImg');let cur=0;
 function showLb(i){cur=(i+G.length)%G.length;lbI.src=G[cur];lbI.alt='Photo '+(cur+1);lb.classList.add('open');lb.setAttribute('aria-hidden','false');}
 function hideLb(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');}
@@ -658,16 +759,16 @@ const tabs=[['home','Home'],['story','Story'],['day','The Day'],['rsvp','RSVP']]
 $('#bnav').innerHTML=tabs.map(t=>`<a href="#${t[0]}" data-s="${t[0]}">${t[1]}</a>`).join('');
 const tabEls=[...document.querySelectorAll('#bnav a')];
 if('IntersectionObserver' in window){
-  const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;const m=id==='countdown'?'home':id==='gallery'?'story':id==='rules'?'rsvp':id;tabEls.forEach(a=>a.classList.toggle('on',a.dataset.s===m))}}),{rootMargin:'-45% 0px -50% 0px'});
-  ['home','countdown','story','gallery','day','rsvp','rules'].forEach(id=>spy.observe(document.getElementById(id)));
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;const m=id==='countdown'?'home':(id==='gallery'||id==='embrace')?'story':id==='rules'?'rsvp':id;tabEls.forEach(a=>a.classList.toggle('on',a.dataset.s===m))}}),{rootMargin:'-45% 0px -50% 0px'});
+  ['home','countdown','story','embrace','gallery','day','rsvp','rules'].forEach(id=>spy.observe(document.getElementById(id)));
   const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
-  document.querySelectorAll('.rv').forEach(el=>{if(!el.closest('.hero'))rv.observe(el)});
-}else{document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'))}
+  document.querySelectorAll('.rv,.tl-wrap').forEach(el=>{if(!el.closest('.hero'))rv.observe(el)});
+}else{document.querySelectorAll('.rv,.tl-wrap').forEach(el=>el.classList.add('in'))}
 
 // countdown
 const cd={D:$('#cdD'),H:$('#cdH'),M:$('#cdM'),S:$('#cdS')};
 const pad=n=>String(n).padStart(2,'0');
-function setT(el,v){if(el.textContent!==v)el.textContent=v}
+function setT(el,v){if(el.textContent!==v){el.textContent=v;el.classList.remove('tk');void el.offsetWidth;el.classList.add('tk')}}
 function tick(){
   let d=when.getTime()-Date.now();
   if(d<=0){['D','H','M','S'].forEach(k=>setT(cd[k],'00'));const m=$('#cdMsg');m.hidden=false;m.textContent=Date.now()-when.getTime()<864e5?'Today we celebrate!':'Thank you for celebrating with us';return false}
@@ -723,6 +824,138 @@ form.addEventListener('submit',async ev=>{
   }
 });
 $('#again').onclick=()=>{form.reset();plusOnes=0;drawPlus();msg.hidden=true;$('#thanks').hidden=true;form.hidden=false;nameI.focus()};
+
+// gentle parallax on the cover florals
+(function(){const pl=document.querySelector('.plate');if(!pl||reduce)return;let tk=false;
+  function go(){tk=false;const y=window.scrollY;if(y<innerHeight*1.4)pl.style.transform='translate3d(0,'+(y*.14).toFixed(1)+'px,0)'}
+  window.addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(go)}},{passive:true})})();
+/* ---------------- EMBRACE SCENE: the couple walk toward each other and hold each other ---------------- */
+(function(){
+  const scene=document.getElementById('scene');if(!scene)return;
+  const INK='#1a3377',ST=`stroke="${INK}" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"`;
+  const S=inner=>`<svg class="part" viewBox="0 0 600 640" aria-hidden="true"><g transform="translate(272 600)">${inner}</g></svg>`;
+  const FACE='M-18 -26C-8 -37 12 -36 17 -23C19 -17 21 -13 26 -9C23 -6 19 -5 19 -2C21 1 20 4 18 6C19 12 16 19 8 24L3 30L-11 30C-23 20 -27 -8 -18 -26Z';
+  const NECK='M-9 24L-7 54L11 54L8 22Z';
+  const px=x=>((272+x)/600*100).toFixed(2)+'%',py=y=>((600+y)/640*100).toFixed(2)+'%';
+
+  /* ---------- BRIDE ---------- */
+  let pleat='',dots='';
+  for(let i=0;i<10;i++){const t=i/9,wx=-18+t*42,hx=-176+t*300;pleat+=`M${wx} -296Q${((wx+hx)/2-8+t*16).toFixed(0)} -150 ${hx} -5`}
+  for(let i=0;i<26;i++){const t=Math.random(),u=Math.random(),y=-290+u*270,xl=-24-(u*148)*(1-0)*1.05,xr=24+u*88;dots+=`<circle cx="${(xl+(xr-xl)*t).toFixed(0)}" cy="${y.toFixed(0)}" r="${(1.6+Math.random()*1.8).toFixed(1)}"/>`}
+  const brideVeil=S(`<path d="M-16 -500C-72 -470 -124 -380 -170 -160C-178 -120 -172 -84 -178 -40C-142 -72 -102 -142 -78 -232C-54 -322 -30 -412 -14 -444Z" fill="url(#eVeil)" stroke="${INK}" stroke-opacity=".35" stroke-width=".9"/><path d="M-30 -470C-70 -420 -112 -320 -152 -150M-24 -450C-52 -390 -84 -300 -112 -190M-20 -440C-36 -380 -56 -310 -80 -230" fill="none" stroke="${INK}" stroke-opacity=".22" stroke-width=".8"/>`);
+  const brideBody=S(`<ellipse cx="-14" cy="3" rx="150" ry="10" fill="#0a1f66" opacity=".3" filter="url(#eBlur)"/>
+    <path d="M-17 -416C-31 -408 -35 -398 -33 -382L38 -388C38 -402 27 -412 14 -416Z" fill="url(#eSkin)" ${ST}/>
+    <path d="M-32 -392C-34 -350 -28 -318 -21 -298C-52 -212 -104 -100 -184 -2L126 0C86 -92 42 -192 25 -296C35 -326 44 -360 40 -388C32 -399 -12 -403 -32 -392Z" fill="url(#eGown)" ${ST}/>
+    <path d="${pleat}" fill="none" stroke="${INK}" stroke-opacity=".2" stroke-width="1"/>
+    <path d="M-12 -296Q10 -150 -140 -8M6 -296Q30 -160 -40 -6M16 -296Q50 -170 60 -4" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="2.2"/>
+    <g fill="#6489cb" opacity=".5">${dots}</g>
+    <path d="M-21 -298C0 -293 14 -293 25 -296" fill="none" stroke="#7f9bd2" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-30 -388C-8 -399 24 -396 38 -386M-14 -392Q-10 -340 -19 -300M20 -392Q22 -340 24 -300" fill="none" stroke="${INK}" stroke-opacity=".4" stroke-width="1"/>
+    <path d="M-184 -2Q-160 -14 -136 -4Q-112 -16 -88 -4Q-64 -16 -40 -4Q-16 -16 8 -3Q32 -15 56 -3Q80 -14 104 -2L126 0L-184 -2Z" fill="#dbe6f8" stroke="${INK}" stroke-opacity=".5" stroke-width=".8"/>
+    <g fill="#fff" stroke="${INK}" stroke-opacity=".6" stroke-width=".7"><circle cx="-20" cy="-381" r="2.4"/><circle cx="-8" cy="-377" r="2.4"/><circle cx="6" cy="-376" r="2.6"/><circle cx="20" cy="-378" r="2.4"/><circle cx="31" cy="-382" r="2.2"/></g>`);
+  const brideUp=S(`<g transform="translate(-4 -392)"><path d="M-7 0C-9 28 -8 56 -6 84L6 84C8 56 9 28 7 0Z" fill="url(#eSkin)" ${ST}/><circle r="7.5" fill="url(#eSkin)"/></g>`);
+  const brideFore=S(`<g transform="translate(-4 -308)"><path d="M-6 0C-6 24 -5 46 -3 62L4 62C5 46 6 24 6 0Z" fill="url(#eSkin)" ${ST}/><path d="M-4 60C-6 70 -6 78 -3 83C0 86 4 84 5 78C6 72 5 66 4 60Z" fill="url(#eSkin)" ${ST}/><path d="M-5.5 50Q0 53 5.5 50" fill="none" stroke="#6489cb" stroke-width="2.4"/><path d="M-2 74V82M1 74V84M3.4 73V80" fill="none" stroke="${INK}" stroke-opacity=".35" stroke-width=".7"/></g>`);
+  const brideHead=S(`<g transform="translate(4 -438)">
+    <path d="${NECK}" fill="url(#eSkin)" ${ST}/>
+    <path d="M-23 -14C-30 10 -24 28 -12 32L-3 22C-14 10 -16 -6 -22 -14Z" fill="#0b1d57"/>
+    <path d="${FACE}" fill="url(#eSkin)" ${ST}/>
+    <ellipse cx="6" cy="8" rx="8" ry="5" fill="#b4c8ee" opacity=".55"/>
+    <ellipse cx="-7" cy="3" rx="4.6" ry="8" fill="url(#eSkin)" stroke="${INK}" stroke-width="1"/>
+    <circle cx="-7" cy="13.5" r="3.2" fill="#fff" stroke="${INK}" stroke-width=".9"/>
+    <path d="M2 -20Q9 -24 16 -20" fill="none" stroke="${INK}" stroke-width="1.3" stroke-opacity=".8"/>
+    <path d="M3 -11Q8 -6.5 13 -11" fill="none" stroke="#0b1d57" stroke-width="1.7"/>
+    <path d="M5 -9.5L4 -6.5M8 -8.2L8 -5M11 -9L12 -6" stroke="#0b1d57" stroke-width=".8"/>
+    <path d="M19 3Q15 5.5 10 4Q15 1.5 19 3Z" fill="#7f9bd2" stroke="${INK}" stroke-width=".8"/><path d="M10 4Q14 8.5 18 6" fill="none" stroke="${INK}" stroke-width=".8"/>
+    <path d="M-27 -12C-48 -46 -32 -84 2 -92C34 -99 64 -80 55 -44C51 -26 36 -20 20 -21C8 -23 -9 -26 -27 -12Z" fill="url(#eGele)" ${ST}/>
+    <path d="M8 -68C14 -108 58 -122 72 -94C79 -76 62 -60 40 -62C26 -62 14 -62 8 -68Z" fill="url(#eGele)" ${ST}/>
+    <path d="M-18 -22C-26 -48 -14 -76 6 -86M-6 -26C-10 -50 4 -74 24 -84M8 -28C8 -50 24 -68 42 -72M22 -30C28 -48 42 -58 52 -60M20 -72C28 -92 44 -104 62 -102M30 -66C42 -84 54 -92 68 -92" fill="none" stroke="${INK}" stroke-opacity=".4" stroke-width="1"/>
+    <path d="M-14 -34C-8 -60 4 -78 22 -86" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="2.4"/>
+  </g>`);
+
+  /* ---------- GROOM ---------- */
+  let kp='';for(let i=0;i<8;i++){const t=i/7,tx=-30+t*66,hx=-60+t*126;kp+=`M${tx} -320Q${((tx+hx)/2+6).toFixed(0)} -160 ${hx} -4`}
+  const groomBody=S(`<ellipse cx="4" cy="3" rx="120" ry="10" fill="#0a1f66" opacity=".3" filter="url(#eBlur)"/>
+    <path d="M-14 -442C-34 -434 -40 -420 -40 -402C-40 -342 -36 -282 -42 -202C-48 -122 -56 -52 -66 0L72 0C62 -60 52 -130 46 -210C42 -282 44 -342 40 -394C38 -422 28 -438 14 -442Z" fill="url(#eKaf)" ${ST}/>
+    <path d="${kp}" fill="none" stroke="#9db6e3" stroke-opacity=".22" stroke-width="1"/>
+    <path d="M-34 -400C-36 -330 -30 -250 -38 -120" fill="none" stroke="#04114a" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+    <path d="M17 -436C22 -380 26 -300 29 -200C31 -140 33 -80 36 -30" fill="none" stroke="#cfe0ff" stroke-width="2.2"/>
+    <g fill="#cfe0ff"><circle cx="19" cy="-410" r="2.2"/><circle cx="21" cy="-384" r="2.2"/><circle cx="23" cy="-358" r="2.2"/><circle cx="25" cy="-332" r="2.2"/><circle cx="27" cy="-306" r="2.2"/></g>
+    <path d="M-16 -442Q0 -424 16 -442" fill="none" stroke="#dce8ff" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M-12 -432Q0 -418 12 -432" fill="none" stroke="#7f9bd2" stroke-width="1.2"/>
+    <path d="M-62 -48Q4 -40 70 -48M-63 -34Q4 -26 69 -34" fill="none" stroke="#bcd0f2" stroke-width="1.6"/>
+    <g fill="#bcd0f2"><path d="M-40 -42l4 -4 4 4 -4 4z"/><path d="M-14 -40l4 -4 4 4 -4 4z"/><path d="M12 -40l4 -4 4 4 -4 4z"/><path d="M38 -42l4 -4 4 4 -4 4z"/></g>
+    <path d="M-40 -396C-12 -386 18 -388 40 -396" fill="none" stroke="#04114a" stroke-opacity=".3" stroke-width="2"/>`);
+  const groomUp=S(`<g transform="translate(-6 -418)"><path d="M-13 0C-16 30 -15 62 -14 92L15 92C16 62 17 30 14 0Z" fill="url(#eKaf)" ${ST}/><path d="M-6 6C-8 36 -7 64 -6 88M4 6C5 36 6 64 6 88" fill="none" stroke="#9db6e3" stroke-opacity=".25" stroke-width="1"/><circle r="12" fill="url(#eKaf)"/></g>`);
+  const groomFore=S(`<g transform="translate(-6 -326)"><path d="M-14 0C-14 24 -12 46 -10 60L12 60C14 46 15 24 14 0Z" fill="url(#eKaf)" ${ST}/><path d="M-10 56L12 56L12 64L-10 64Z" fill="#cfe0ff" stroke="${INK}" stroke-width="1"/><path d="M-6 6C-7 26 -6 44 -5 56M5 6C6 26 6 44 6 56" fill="none" stroke="#9db6e3" stroke-opacity=".25" stroke-width="1"/><path d="M-6 62C-8 74 -7 82 -3 86C1 89 6 87 7 80C8 74 7 68 6 62Z" fill="url(#eSkin)" ${ST}/><path d="M-3 78V87M1 77V89M4.4 76V85" fill="none" stroke="${INK}" stroke-opacity=".35" stroke-width=".7"/></g>`);
+  const groomHead=S(`<g transform="translate(6 -478) scale(1.06)">
+    <path d="${NECK}" fill="url(#eSkin)" ${ST}/>
+    <path d="M-24 -22C-27 -2 -24 12 -20 14L-14 8C-18 -2 -18 -14 -22 -22Z" fill="#0b1d57"/>
+    <path d="${FACE}" fill="url(#eSkin)" ${ST}/>
+    <path d="M-12 22C-20 12 -22 -2 -20 -8C-14 6 -6 14 6 16C12 16 17 12 19 5C19 12 17 20 9 25C4 31 -6 31 -12 22Z" fill="#14307f" opacity=".78"/>
+    <path d="M19 1C14 -1 10 -1 8 1C12 3 16 3 19 1Z" fill="#0b1d57"/>
+    <ellipse cx="6" cy="6" rx="7" ry="4.5" fill="#b4c8ee" opacity=".45"/>
+    <ellipse cx="-7" cy="3" rx="4.6" ry="8" fill="url(#eSkin)" stroke="${INK}" stroke-width="1"/>
+    <path d="M1 -20Q9 -24.5 17 -20" fill="none" stroke="#0b1d57" stroke-width="2.2"/>
+    <path d="M3 -11Q8 -6.5 13 -11" fill="none" stroke="#0b1d57" stroke-width="1.7"/>
+    <path d="M-25 -21C-27 -52 5 -64 23 -40L26 -26C9 -39 -8 -35 -25 -21Z" fill="url(#eCap)" ${ST}/>
+    <path d="M-25 -21C-8 -35 9 -39 26 -26" fill="none" stroke="#8fb0ee" stroke-width="1.8"/>
+    <path d="M-16 -34C-6 -48 8 -52 18 -44" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+  </g>`);
+
+  /* ---------- build layers ---------- */
+  const L1=document.getElementById('L1'),L2=document.getElementById('L2'),L3=document.getElementById('L3');
+  function mk(parent,role,inner){const w=document.createElement('div');w.className='w '+role;if(role==='g'){const f=document.createElement('div');f.className='flip';f.innerHTML=inner;w.appendChild(f)}else w.innerHTML=inner;parent.appendChild(w);return w}
+  const B=[mk(L1,'b',`<div class="rot veil">${brideVeil}</div>${brideBody}`),mk(L2,'b',`<div class="rot up">${brideUp}<div class="rot fore">${brideFore}</div></div>`),mk(L3,'b',`<div class="rot hd">${brideHead}</div>`)];
+  const G=[mk(L1,'g',groomBody),mk(L2,'g',`<div class="rot up">${groomUp}<div class="rot fore">${groomFore}</div></div>`),mk(L3,'g',`<div class="rot hd">${groomHead}</div>`)];
+  const q=(w,c)=>w.querySelector('.'+c);
+  const bv=q(B[0],'veil'),bu=q(B[1],'up'),bf=q(B[1],'fore'),bh=q(B[2],'hd'),gu=q(G[1],'up'),gf=q(G[1],'fore'),gh=q(G[2],'hd');
+  bv.style.transformOrigin=`${px(-16)} ${py(-498)}`;
+  bu.style.transformOrigin=`${px(-4)} ${py(-392)}`;bf.style.transformOrigin=`${px(-4)} ${py(-308)}`;bh.style.transformOrigin=`${px(4)} ${py(-404)}`;
+  gu.style.transformOrigin=`${px(-6)} ${py(-418)}`;gf.style.transformOrigin=`${px(-6)} ${py(-326)}`;gh.style.transformOrigin=`${px(6)} ${py(-436)}`;
+
+  /* ---------- petals & sparkles ---------- */
+  const pts=document.getElementById('pts');let ph='';
+  for(let i=0;i<20;i++){const sp=i%4===3,s=sp?3+Math.random()*3:8+Math.random()*6;
+    ph+=`<i class="pt${sp?' sp':''}" style="--x:${(24+Math.random()*52).toFixed(0)}%;--y:${(34+Math.random()*34).toFixed(0)}%;--s:${s.toFixed(0)}px;--dx:${((Math.random()-.5)*90).toFixed(0)}px;--r:${((Math.random()-.5)*480).toFixed(0)}deg;--d:${(5+Math.random()*3).toFixed(1)}s;--dl:${(Math.random()*5).toFixed(1)}s"></i>`}
+  pts.innerHTML=ph;
+  const cap=document.getElementById('embCap');
+  if(cap)cap.innerHTML=`${esc(CONFIG.coupleA)} <b>&amp;</b> ${esc(CONFIG.coupleB)}, forever starts here`;
+
+  /* ---------- timeline ---------- */
+  const T=8.2,cl=x=>Math.max(0,Math.min(1,x)),lerp=(a,b,t)=>a+(b-a)*t,E=x=>1-Math.pow(1-x,3),IO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+  const glow=document.getElementById('glow');
+  function render(t){
+    const walk=E(cl(t/4.4)),reach=IO(cl((t-4.1)/1.1)),step=IO(cl((t-5.2)/1.6)),wrap=IO(cl((t-5.3)/1.5)),tilt=IO(cl((t-5.9)/1.5));
+    const x=lerp(lerp(66,12,walk),2,step);
+    let bob=0;
+    if(t<4.7)bob=Math.abs(Math.sin(t*7.4))*5.5*Math.min(1,(1-walk)*5);
+    else if(t>5.2&&t<6.9)bob=Math.abs(Math.sin((t-5.2)*9))*2.4*Math.sin(Math.PI*cl((t-5.2)/1.7));
+    const br=t>7?Math.sin((t-7)*1.6)*1.1:0,lean=(1-walk)*1.8+tilt*1.4,sw=Math.sin(t*7.4)*7*(1-walk)*(1-reach);
+    const tb=`translate3d(${-x}%,${(-bob+br).toFixed(2)}px,0) rotate(${lean.toFixed(2)}deg)`,tg=`translate3d(${x}%,${(-bob+br*.8).toFixed(2)}px,0) rotate(${(-lean).toFixed(2)}deg)`;
+    B.forEach(e=>e.style.transform=tb);G.forEach(e=>e.style.transform=tg);
+    bu.style.transform=`rotate(${lerp(lerp(3+sw,-74,reach),-42,wrap).toFixed(2)}deg)`;
+    bf.style.transform=`rotate(${lerp(lerp(-7+sw*.6,-8,reach),-120,wrap).toFixed(2)}deg)`;
+    gu.style.transform=`rotate(${lerp(lerp(3-sw,-80,reach),-36,wrap).toFixed(2)}deg)`;
+    gf.style.transform=`rotate(${lerp(lerp(-7-sw*.6,-10,reach),-112,wrap).toFixed(2)}deg)`;
+    bh.style.transform=`translate(${(.8*tilt).toFixed(2)}%,${(.6*tilt).toFixed(2)}%) rotate(${(-7*tilt+Math.sin(t*3)*.4).toFixed(2)}deg)`;
+    gh.style.transform=`translate(${(-1.6*tilt).toFixed(2)}%,${(-.5*tilt).toFixed(2)}%) rotate(${(8*tilt).toFixed(2)}deg)`;
+    bv.style.transform=`rotate(${(-(1-walk)*5+Math.sin(t*2.2)*1.8).toFixed(2)}deg)`;
+    glow.style.opacity=IO(cl((t-5.8)/1.8)).toFixed(3);
+  }
+  let raf=0,t0=0,started=false;
+  function loop(){const t=(performance.now()-t0)/1000;if(t>=T){render(T);scene.classList.add('done');return}render(t);raf=requestAnimationFrame(loop)}
+  function play(){cancelAnimationFrame(raf);scene.classList.remove('done');t0=performance.now();loop()}
+  const reduceM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  render(0);
+  if(reduceM){render(T);scene.classList.add('done');const r=document.getElementById('replay');if(r)r.hidden=true}
+  else{
+    const r=document.getElementById('replay');if(r)r.addEventListener('click',play);
+    if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;play();io.disconnect()}},{threshold:.55});io.observe(scene)}
+    else{started=true;play()}
+  }
+  window.__emb={render,T,play,stop:()=>cancelAnimationFrame(raf)};
+})();
+
 </script>
 </body>
 </html>
